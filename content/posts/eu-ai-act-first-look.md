@@ -1,10 +1,11 @@
 ---
 title: A first look at the EU AI Act
-date: 2026-11-25
+date: 2026-10-25
 summary: Placeholder note: where I'm starting, and what I want to find out.
 image: eu-ai-act-first-look.svg
 imageAlt: The Pixel Facie robot reading a book, drawn in amber LED dots on a dark panel
 tags: EU AI Act
+draft: true
 ---
 
 *This is a placeholder. The real note is coming.*
