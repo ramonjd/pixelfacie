@@ -340,12 +340,42 @@ a.label:hover {
 	}
 }
 
-/* The newest note: a label, then its title, summary and topics, under a
-   thin line. */
+/* The newest note: its image on the left, then a label, its title, summary
+   and topics. On a phone the image sits above the text. */
 .exhibit {
 	display: flex;
+	gap: 28px;
+	align-items: flex-start;
+}
+
+.exhibit-image-link {
+	flex: 0 0 240px;
+}
+
+.exhibit-image {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 6px;
+}
+
+.exhibit-text {
+	display: flex;
+	flex: 1;
 	flex-direction: column;
 	gap: 12px;
+}
+
+@media (max-width: 600px) {
+	.exhibit {
+		flex-direction: column;
+		gap: 16px;
+	}
+
+	.exhibit-image-link {
+		flex: none;
+		width: 100%;
+	}
 }
 
 .exhibit h2 {

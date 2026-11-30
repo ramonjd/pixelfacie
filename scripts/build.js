@@ -426,19 +426,22 @@ function renderPostList(posts) {
 	return `<ul class="post-list">${items.join('')}\n</ul>`;
 }
 
-// The home page's Exhibit A: a small label with the date, then the newest
-// note's title, linking to it, its summary and its topics. With no notes yet,
-// it says the first one is coming.
+// The home page's Exhibit A: the newest note's image, then a small label with
+// the date, the note's title, linking to it, its summary and its topics. With
+// no notes yet, it says the first one is coming.
 function renderLatestNote(post) {
 	const label = (date) =>
 		`<p class="label"><span class="label-accent">Exhibit A</span> · Latest note${date}</p>`;
 	if (!post) {
-		return `${label('')}<h2 id="exhibit-title">First note coming soon</h2>`;
+		return `<div class="exhibit-text">${label('')}<h2 id="exhibit-title">First note coming soon</h2></div>`;
 	}
 	const summary = post.summary
 		? `<p class="exhibit-summary">${escapeHtml(post.summary)}</p>`
 		: '';
-	return `${label(` · <time datetime="${post.date}">${formatDate(post.date)}</time>`)}<h2 id="exhibit-title"><a href="/notes/${post.slug}/">${escapeHtml(post.title)}</a></h2>${summary}${renderTags(post.tags)}`;
+	const image = post.image
+		? `<a class="exhibit-image-link" href="/notes/${post.slug}/" tabindex="-1" aria-hidden="true"><img class="exhibit-image" src="${escapeHtml(post.image)}" alt="" width="960" height="540"></a>`
+		: '';
+	return `${image}<div class="exhibit-text">${label(` · <time datetime="${post.date}">${formatDate(post.date)}</time>`)}<h2 id="exhibit-title"><a href="/notes/${post.slug}/">${escapeHtml(post.title)}</a></h2>${summary}${renderTags(post.tags)}</div>`;
 }
 
 // The home page's Earlier notes and Topics, under Exhibit A. Earlier notes
