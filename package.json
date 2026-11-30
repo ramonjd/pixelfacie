@@ -8,7 +8,7 @@
   },
   "scripts": {
     "build": "node scripts/build.js",
-    "preview": "npm run build && npx --yes serve dist"
+    "preview": "npm run build && (node --watch-path=content --watch-path=src --watch-path=scripts scripts/build.js & npx --yes serve dist)"
   },
   "dependencies": {
     "marked": "^18.1.3",
