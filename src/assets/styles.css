@@ -757,6 +757,7 @@ a.label:hover {
 	width: 14px;
 	height: 14px;
 	margin: 0;
+	font-size: inherit;
 	border: 1.5px solid var(--muted);
 	border-radius: 2px;
 }
