@@ -873,7 +873,6 @@ a.label:hover {
    page heading keeps the dot-matrix font. */
 .about {
 	display: flex;
-	max-width: 40em;
 	flex-direction: column;
 	gap: 48px;
 	font-family: var(--serif-font);
@@ -888,6 +887,12 @@ a.label:hover {
 	font-size: 24px;
 }
 
+/* The About text and the notice share the note's reading styles, but their
+   headings sit at the top, level with the avatar and inside the box. */
+.about .prose h2:first-of-type {
+	margin-top: 0;
+}
+
 /* The not-legal-advice notice, in a thin amber box so it can't be missed. */
 .notice {
 	padding: 24px 28px;
@@ -900,20 +905,25 @@ a.label:hover {
 	font-size: 20px;
 }
 
-/* The avatar beside "Who's writing", or above it on a narrow screen. */
-.about-who {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: flex-start;
-	gap: 24px 32px;
+/* The About text and the notice run the full width of the content area. */
+.about .prose {
+	max-width: none;
 }
 
+/* The avatar sits at the top right, with the text flowing round it: 8px a
+   dot, or 4px a dot on a phone. */
 .about-avatar {
-	flex: none;
+	float: right;
+	width: 128px;
+	height: 160px;
+	margin: 4px 0 24px 32px;
 }
 
-.about-who > div {
-	flex: 1 1 240px;
+@media (max-width: 600px) {
+	.about-avatar {
+		width: 64px;
+		height: 80px;
+	}
 }
 
 /* Motion
