@@ -1,7 +1,7 @@
 ---
 title: A first note
 date: 2026-11-24
-summary: This is the first post! Why am I doing this?
+summary: This is the first note! Why am I doing this?
 image: bot-reading.svg
 imageAlt: The Pixel Facie robot reading a book, drawn in amber LED dots on a dark panel
 tags: personal
@@ -17,7 +17,7 @@ The real reason to trade time out of my week to read and document issues of AI l
 
 I studied law at university, but right after graduation I was swept away by the first technological disruptor of the century. Yes, the internet. Those were good times. Because of the internet I threw away my tie and suit, swapped them for a flannel shirt, infrequent shave days and a keyboard. More specifically, I got a foot in the door at a tech company and never looked back. The industry took me around the world, and afforded me a pretty good living. But the nagging feeling that I'd left something unfinished never left me. I regretted never having taken the next step to become a lawyer (in the practical sense) once and for all.
 
-A few decades later, here we are facing another, fiercer disruptor - AI. For me it's a timely and endlessly interesting topic to reignite my academic matchsticks. Not only do I work with the technology every day, I, like many others, want to make sense of how AI will affect our lives, especially given the hyperspeed nature of change.
+A few decades later, here we are facing another, fiercer disruptor: AI. For me it's a timely and endlessly interesting topic to reignite my academic matchsticks. Not only do I work with the technology every day, I, like many others, want to make sense of how AI will affect our lives, especially given the hyperspeed nature of change.
 
 So here is where I'll start. The current status of my progress is:
 
@@ -31,7 +31,7 @@ Wish me luck. This old dog will need it!
 
 While I'm not quite sure how things will work out, I've got to start somewhere.
 
-My posts will cover whatever interests me primarily, but I'm mainly interested in looking at legal topics and scenarios, some real, others concocted, and learning about current and proposed laws and policies that apply to them.
+My posts will cover whatever interests me, but I'll mainly engage with legal topics and scenarios, some real, others concocted, and learn about current and proposed laws and policies that apply to them.
 
 For example, who is liable when an AI gets something wrong? You, as the user of AI, or the company that provided and trained the tools? Who owns what you make with AI and how can you prove it? How can we safeguard AI for a safer society and economy? How do we protect workers from becoming reverse centaurs[^reverse-centaurs]? Some laws might be settled, others vague and untested. This is what I hope to find out.
 
