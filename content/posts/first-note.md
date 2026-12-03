@@ -1,6 +1,6 @@
 ---
 title: A first note
-date: 2026-11-24
+date: 2026-12-02
 summary: This is the first note! Why am I doing this?
 image: bot-reading.svg
 imageAlt: The Pixel Facie robot reading a book, drawn in amber LED dots on a dark panel
