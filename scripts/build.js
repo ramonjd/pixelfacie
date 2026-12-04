@@ -45,7 +45,7 @@ const SITE_NAME = 'Pixel Facie';
 const SITE_URL = 'https://pixelfacie.com';
 // Shown in search results and read by feeds and AI tools. Notes use their
 // own summary instead.
-const SITE_DESCRIPTION = 'First impressions of AI law. Learning notes, not legal advice.';
+const SITE_DESCRIPTION = 'Study sessions in AI law and policy. Learning notes, not legal advice.';
 const POSTS_ON_HOME_PAGE = 3;
 const TOPICS_ON_HOME_PAGE = 6;
 
@@ -156,6 +156,11 @@ async function build() {
 		content: render(await loadTemplate('about'), {
 			avatar: ledBase('avatar', 16, 20) + drawLed(FRAMES.front, AVATAR_LEVELS, 'avatar', 'avatar-0'),
 		}),
+	});
+
+	await writePage('feed/index.html', {
+		title: `Subscribe · ${SITE_NAME}`,
+		content: render(await loadTemplate('feed'), { feedUrl: `${SITE_URL}/feed.xml` }),
 	});
 
 	const notesTemplate = await loadTemplate('notes');

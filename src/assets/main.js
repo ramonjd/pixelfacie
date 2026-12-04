@@ -1,6 +1,7 @@
 const THEME_STORAGE_KEY = 'theme';
 
 setUpThemeToggle();
+setUpCopyButtons();
 
 function setUpThemeToggle() {
 	const button = document.querySelector('.theme-toggle');
@@ -22,4 +23,24 @@ function setUpThemeToggle() {
 	});
 
 	updateLabel();
+}
+
+// A button that copies its data-copy text, such as the feed address on the
+// Subscribe page. It stays hidden where the browser can't copy.
+function setUpCopyButtons() {
+	if (!navigator.clipboard) {
+		return;
+	}
+
+	for (const button of document.querySelectorAll('.copy-button')) {
+		button.hidden = false;
+		button.addEventListener('click', async () => {
+			try {
+				await navigator.clipboard.writeText(button.dataset.copy);
+				button.textContent = 'Copied';
+			} catch {
+				button.textContent = 'Select the address to copy it';
+			}
+		});
+	}
 }

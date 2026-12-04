@@ -284,8 +284,48 @@ a:hover {
 	gap: 16px;
 }
 
+/* Subscribe and GitHub sit together at the right of the footer. */
+.site-footer-links {
+	display: flex;
+	gap: 16px;
+}
+
+/* The feed address on the Subscribe page, with its Copy button. */
+.feed-address {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+}
+
+.feed-address code {
+	padding: 6px 10px;
+	border: 1px solid var(--line);
+	border-radius: 4px;
+	background: var(--surface);
+	overflow-wrap: anywhere;
+}
+
+.copy-button {
+	padding: 6px 12px;
+	border: 1px solid var(--pill-line);
+	border-radius: 4px;
+	background: none;
+	color: var(--text);
+	font-family: var(--mono-font);
+	font-size: 12px;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	cursor: pointer;
+}
+
+.copy-button:hover {
+	border-color: var(--accent);
+	color: var(--accent);
+}
+
 /* Home page
-   ====================================================================== */
+   ======================================================================
 
 /* Small mono labels: dates, topics, section names. */
 .label {
