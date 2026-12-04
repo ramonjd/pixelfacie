@@ -1184,9 +1184,18 @@ a.label:hover {
 		font-size: 9.5pt;
 	}
 
-	/* The quote mark and ticked boxes are painted backgrounds, which
-	   browsers skip when printing unless told otherwise. */
-	.prose blockquote::before,
+	/* Quotes print plain: indented, in the body colour, with no mark. */
+	.prose blockquote {
+		padding-left: 2em;
+		color: var(--text);
+	}
+
+	.prose blockquote::before {
+		display: none;
+	}
+
+	/* Ticked boxes are painted backgrounds, which browsers skip when
+	   printing unless told otherwise. */
 	.prose li > input[type="checkbox"] {
 		print-color-adjust: exact;
 	}
