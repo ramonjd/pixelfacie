@@ -798,6 +798,17 @@ a.label:hover {
 	box-shadow: inset 0 0 0 2px var(--bg);
 }
 
+.prose blockquote {
+	margin-right: 0;
+	margin-left: 0;
+	padding-left: 20px;
+	border-left: 2px solid var(--accent);
+}
+
+.prose blockquote > * + * {
+	margin-top: 1em;
+}
+
 .prose pre {
 	overflow-x: auto;
 	padding: 16px;
