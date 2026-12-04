@@ -1184,9 +1184,11 @@ a.label:hover {
 		font-size: 9.5pt;
 	}
 
-	/* Quotes print plain: indented, in the body colour, with no mark. */
+	/* Quotes print plain: a thin rule on the left, in the body colour,
+	   with no mark. */
 	.prose blockquote {
-		padding-left: 2em;
+		padding-left: 1em;
+		border-left: 1.5pt solid var(--line);
 		color: var(--text);
 	}
 
