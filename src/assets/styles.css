@@ -799,10 +799,23 @@ a.label:hover {
 }
 
 .prose blockquote {
+	position: relative;
 	margin-right: 0;
 	margin-left: 0;
-	padding-left: 20px;
-	border-left: 2px solid var(--accent);
+	padding-left: 60px;
+	color: var(--muted);
+}
+
+/* An opening quote mark drawn in LED dots, 4px a dot. */
+.prose blockquote::before {
+	content: "";
+	position: absolute;
+	top: 6px;
+	left: 0;
+	width: 40px;
+	height: 20px;
+	background: var(--accent);
+	mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 5'><circle cx='3.5' cy='0.5' r='0.4'/><circle cx='9.5' cy='0.5' r='0.4'/><circle cx='2.5' cy='1.5' r='0.4'/><circle cx='8.5' cy='1.5' r='0.4'/><circle cx='0.5' cy='2.5' r='0.4'/><circle cx='1.5' cy='2.5' r='0.4'/><circle cx='2.5' cy='2.5' r='0.4'/><circle cx='6.5' cy='2.5' r='0.4'/><circle cx='7.5' cy='2.5' r='0.4'/><circle cx='8.5' cy='2.5' r='0.4'/><circle cx='0.5' cy='3.5' r='0.4'/><circle cx='1.5' cy='3.5' r='0.4'/><circle cx='2.5' cy='3.5' r='0.4'/><circle cx='6.5' cy='3.5' r='0.4'/><circle cx='7.5' cy='3.5' r='0.4'/><circle cx='8.5' cy='3.5' r='0.4'/><circle cx='0.5' cy='4.5' r='0.4'/><circle cx='1.5' cy='4.5' r='0.4'/><circle cx='2.5' cy='4.5' r='0.4'/><circle cx='6.5' cy='4.5' r='0.4'/><circle cx='7.5' cy='4.5' r='0.4'/><circle cx='8.5' cy='4.5' r='0.4'/></svg>") no-repeat center / contain;
 }
 
 .prose blockquote > * + * {
