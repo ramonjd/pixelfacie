@@ -16,6 +16,9 @@
 // add `image: file-name.jpg` and `imageAlt: what the image shows`. The build
 // stops if a note that isn't a draft is missing either.
 //
+// To pin a note's main point in a box beside the text, add
+// `keyPoint: one or two sentences`. Markdown such as *italics* works.
+//
 // To tag a note, add `tags: EU AI Act, Policy`. Each tag gets a page at
 // /topics/eu-ai-act/ listing its notes, and /topics/ lists every tag.
 //
@@ -198,6 +201,9 @@ async function build() {
 				image: post.image
 					? `<img class="post-image" src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}">`
 					: '',
+				keyPoint: post.keyPoint
+					? `<aside class="key-point" aria-labelledby="key-point-title"><h2 id="key-point-title" class="label">Key point</h2><p>${post.keyPoint}</p></aside>`
+					: '',
 				body: post.html,
 			}),
 		});
@@ -346,6 +352,7 @@ async function loadPost(file) {
 		summary: meta.summary ?? '',
 		image: meta.image ? `/notes/images/${meta.image}` : '',
 		imageAlt: meta.imageAlt ?? '',
+		keyPoint: meta.keyPoint ? marked.parseInline(meta.keyPoint) : '',
 		tags: (meta.tags ?? '')
 			.split(',')
 			.map((tag) => tag.trim())

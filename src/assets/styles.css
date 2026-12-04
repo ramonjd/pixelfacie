@@ -718,6 +718,44 @@ a.label:hover {
 	margin-bottom: 40px;
 }
 
+/* A note's key point, from its front matter: a framed box at the top of a
+   right-hand column, or between the title and the text at 760px and below. */
+.key-point {
+	margin-bottom: 40px;
+	padding: 20px 24px;
+	border: 1px solid var(--accent);
+	border-radius: 6px;
+}
+
+.key-point h2 {
+	margin-bottom: 10px;
+	color: var(--accent);
+}
+
+.key-point p {
+	font-size: 17px;
+	line-height: 1.6;
+}
+
+@media screen and (min-width: 761px) {
+	.post:has(> .key-point) {
+		display: grid;
+		grid-template-columns: minmax(0, 40em) minmax(200px, 1fr);
+		column-gap: 48px;
+		align-items: start;
+		max-width: none;
+	}
+
+	.post > :not(.key-point) {
+		grid-column: 1;
+	}
+
+	.post > .key-point {
+		grid-row: 1 / span 3;
+		grid-column: 2;
+	}
+}
+
 /* The reading column, in the serif: about 65 characters a line. */
 .prose {
 	max-width: 65ch;
@@ -1182,6 +1220,19 @@ a.label:hover {
 	.reading-list .why,
 	.footnotes ol {
 		font-size: 9.5pt;
+	}
+
+	/* The key point prints above the text, in a plain frame. */
+	.key-point {
+		margin-bottom: 18pt;
+		padding: 10pt 12pt;
+		border: 1pt solid var(--text);
+		border-radius: 0;
+		break-inside: avoid;
+	}
+
+	.key-point p {
+		font-size: 11pt;
 	}
 
 	/* Quotes print plain: a thin rule on the left, in the body colour,
