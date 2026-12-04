@@ -5,7 +5,7 @@ summary: You might hate talking to the company chat bot, but can a company be ru
 image: zero-human-board.svg
 imageAlt: Four robots and one small human sit behind a boardroom table, with a question mark over the human, drawn in amber LED dots on a dark panel
 keyQuestion: Can an AI be a company director in Australia?
-keyPoint: Under s 201B(1) of the Corporations Act 2001 (Cth), only an individual (a natural person, at least 18) can be appointed as a company director.
+keyPoint: Under s 201B(1) of the *Corporations Act 2001* (Cth), only an individual (a natural person, at least 18) can be appointed as a company director.
 tags: Corporate Law
 ---
 
