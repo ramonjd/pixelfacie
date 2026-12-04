@@ -2,6 +2,7 @@ const THEME_STORAGE_KEY = 'theme';
 
 setUpThemeToggle();
 setUpCopyButtons();
+setUpRevealButtons();
 
 function setUpThemeToggle() {
 	const button = document.querySelector('.theme-toggle');
@@ -42,5 +43,24 @@ function setUpCopyButtons() {
 				button.textContent = 'Select the address to copy it';
 			}
 		});
+	}
+}
+
+// A button that shows and hides the element named in its aria-controls, such
+// as the answer in a note's key point. Without this script the answer stays
+// visible and the button stays hidden.
+function setUpRevealButtons() {
+	for (const button of document.querySelectorAll('.reveal-button')) {
+		const answer = document.getElementById(button.getAttribute('aria-controls'));
+
+		function show(isShown) {
+			answer.hidden = !isShown;
+			button.setAttribute('aria-expanded', String(isShown));
+			button.textContent = isShown ? 'Hide answer' : 'Show answer';
+		}
+
+		button.hidden = false;
+		button.addEventListener('click', () => show(answer.hidden));
+		show(false);
 	}
 }

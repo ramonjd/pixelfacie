@@ -18,6 +18,8 @@
 //
 // To pin a note's main point in a box beside the text, add
 // `keyPoint: one or two sentences`. Markdown such as *italics* works.
+// Add `keyQuestion: a question` too and the box asks it first, with the key
+// point hidden behind a "Show answer" button.
 //
 // To tag a note, add `tags: EU AI Act, Policy`. Each tag gets a page at
 // /topics/eu-ai-act/ listing its notes, and /topics/ lists every tag.
@@ -207,7 +209,11 @@ async function build() {
 					? `<img class="post-image" src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt)}">`
 					: '',
 				keyPoint: post.keyPoint
-					? `<aside class="key-point" aria-labelledby="key-point-title"><h2 id="key-point-title" class="label">Key point</h2><p>${post.keyPoint}</p></aside>`
+					? `<aside class="key-point" aria-labelledby="key-point-title"><h2 id="key-point-title" class="label">Key point</h2>${
+							post.keyQuestion
+								? `<p class="key-point-question">${post.keyQuestion}</p><button class="reveal-button" type="button" aria-expanded="true" aria-controls="key-point-answer" hidden>Hide answer</button><p id="key-point-answer">${post.keyPoint}</p>`
+								: `<p>${post.keyPoint}</p>`
+						}</aside>`
 					: '',
 				body: post.html,
 			}),
@@ -358,6 +364,7 @@ async function loadPost(file) {
 		image: meta.image ? `/notes/images/${meta.image}` : '',
 		imageAlt: meta.imageAlt ?? '',
 		keyPoint: meta.keyPoint ? marked.parseInline(meta.keyPoint) : '',
+		keyQuestion: meta.keyQuestion ? marked.parseInline(meta.keyQuestion) : '',
 		tags: (meta.tags ?? '')
 			.split(',')
 			.map((tag) => tag.trim())

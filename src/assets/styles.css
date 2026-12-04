@@ -306,7 +306,8 @@ a:hover {
 	overflow-wrap: anywhere;
 }
 
-.copy-button {
+.copy-button,
+.reveal-button {
 	padding: 6px 12px;
 	border: 1px solid var(--pill-line);
 	border-radius: 4px;
@@ -319,7 +320,8 @@ a:hover {
 	cursor: pointer;
 }
 
-.copy-button:hover {
+.copy-button:hover,
+.reveal-button:hover {
 	border-color: var(--accent);
 	color: var(--accent);
 }
@@ -775,6 +777,19 @@ a.label:hover {
 .key-point p {
 	font-size: 17px;
 	line-height: 1.6;
+}
+
+.key-point .key-point-question {
+	font-size: 19px;
+	font-weight: 600;
+}
+
+.key-point .key-point-question + * {
+	margin-top: 14px;
+}
+
+.reveal-button + p {
+	margin-top: 14px;
 }
 
 @media screen and (min-width: 761px) {
@@ -1273,6 +1288,19 @@ a.label:hover {
 
 	.key-point p {
 		font-size: 11pt;
+	}
+
+	/* The answer always prints. */
+	.key-point .reveal-button {
+		display: none;
+	}
+
+	.key-point [hidden] {
+		display: block;
+	}
+
+	.key-point .key-point-question {
+		font-size: 12pt;
 	}
 
 	/* Quotes print plain: a thin rule on the left, in the body colour,
