@@ -929,6 +929,15 @@ a.label:hover {
 	font-size: 0.85em;
 }
 
+/* The line at the end of a note saying it's a reading of the law on its date. */
+.prose .as-at {
+	margin-top: 48px;
+	color: var(--muted);
+	font-family: var(--mono-font);
+	font-size: 13px;
+	line-height: 1.6;
+}
+
 /* The labels that open the reading list and the notes at the end of a note,
    each followed by a thin rule. */
 .prose .end-label {

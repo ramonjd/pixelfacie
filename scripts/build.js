@@ -195,7 +195,10 @@ async function build() {
 	}
 
 	const postTemplate = await loadTemplate('post');
+	// Where a note's text ends: before its reading list or footnotes, if it has them.
+	const endOfText = /(?=<h2 class="label end-label">Reading list<\/h2>|<section class="footnotes")/;
 	for (const post of posts) {
+		const asAt = `<p class="as-at">My reading of the law as at ${formatDate(post.date, 'long')}. Not legal advice, and possibly wrong.</p>`;
 		await writePage(`notes/${post.slug}/index.html`, {
 			title: `${escapeHtml(post.title)} · ${SITE_NAME}`,
 			description: post.summary,
@@ -215,7 +218,7 @@ async function build() {
 								: `<p>${post.keyPoint}</p>`
 						}</aside>`
 					: '',
-				body: post.html,
+				body: endOfText.test(post.html) ? post.html.replace(endOfText, asAt) : post.html + asAt,
 			}),
 		});
 	}
@@ -594,10 +597,10 @@ async function writePage(outputPath, { title, content, description, noteData = '
 
 // Helpers
 
-function formatDate(isoDate) {
+function formatDate(isoDate, month = 'short') {
 	return new Date(`${isoDate}T00:00:00Z`).toLocaleDateString('en-AU', {
 		day: 'numeric',
-		month: 'short',
+		month,
 		year: 'numeric',
 		timeZone: 'UTC',
 	});
