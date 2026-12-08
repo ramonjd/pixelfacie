@@ -5,7 +5,7 @@ summary: If a company's AI agent misleads a customer, is the company liable?
 image: ai-agent-soz.svg
 imageAlt: A robot with crossed-out eyes and a wobbly mouth says "LOL SOZ!" in a speech bubble while a customer's bubble asks "??", drawn in amber LED dots on a dark panel
 keyQuestion: Can a company be liable for representations made by its AI agents?
-keyPoint: Probably yes. At least under section 18 of the Australian Consumer Law, even though it doesn't expressly cover "AI" but "person".
+keyPoint: Probably yes. At least under section 18 of the Australian Consumer Law, even though it refers to a "person" and not "AI".
 tags: Consumer Law
 ---
 
@@ -51,7 +51,7 @@ Even as AI takes over the roles that people once did, and represents the actions
 
 ## Questions for later
 
-Where it can be proven that a contract was formed, then something I should look into are the provisions of the *Electronic Transactions Act 1999* (Cth), especially section 15C. It states that a contract formed by the interaction of an "automated message system" and a "natural person" isn't invalid just because no natural person reviewed or intervened in what the automated system did.
+Where it can be proven that a contract was formed, I should look into the provisions of the *Electronic Transactions Act 1999* (Cth), especially section 15C. It states that a contract formed by the interaction of an "automated message system" and a "natural person" isn't invalid just because no natural person reviewed or intervened in what the automated system did.
 
 
 ## Reading list
