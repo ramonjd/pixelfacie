@@ -300,6 +300,7 @@ a:hover {
 	left: 24px;
 	padding: 6px 10px;
 	border: 1px solid var(--pill-line);
+	border-radius: 999px;
 	background: var(--bg);
 	line-height: 1;
 }
