@@ -1067,6 +1067,48 @@ a.label:hover {
 	text-decoration: none;
 }
 
+/* Previous and next notes, side by side at the end of a note, stacked on a
+   phone. The next note keeps to the right even when there is no previous. */
+.note-links {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 24px;
+	margin-top: 48px;
+	padding-top: 24px;
+	border-top: 1px solid var(--line);
+	font-family: var(--serif-font);
+	font-size: 17px;
+	line-height: 1.4;
+}
+
+.note-links a {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	color: var(--text);
+	text-decoration: none;
+}
+
+.note-links a:hover {
+	color: var(--accent);
+}
+
+.note-link-next {
+	grid-column: 2;
+	text-align: right;
+}
+
+@media (max-width: 600px) {
+	.note-links {
+		grid-template-columns: 1fr;
+	}
+
+	.note-link-next {
+		grid-column: 1;
+		text-align: left;
+	}
+}
+
 /* About page
    ====================================================================== */
 
@@ -1208,6 +1250,7 @@ a.label:hover {
 	.site-footer,
 	.post-header > a.label,
 	.post-image,
+	.note-links,
 	.footnotes [data-footnote-backref] {
 		display: none;
 	}
