@@ -253,6 +253,7 @@ a:hover {
    edge and repeats sideways, 6px per dot, so 108px tall. The bottom padding
    keeps the text above it. */
 .site-footer {
+	position: relative;
 	margin-top: 96px;
 	padding-top: 28px;
 	padding-bottom: calc(108px + 24px);
@@ -284,7 +285,26 @@ a:hover {
 	gap: 16px;
 }
 
-/* Subscribe and GitHub sit together at the right of the footer. */
+/* The footer stacks, aligned left, at the 760px breakpoint. */
+@media (max-width: 760px) {
+	.site-footer-text {
+		flex-direction: column;
+	}
+}
+
+/* "Built with Spacefast" in a pill at the bottom left, over the city. The
+   site background behind it keeps it readable against the lit windows. */
+.site-footer-credit {
+	position: absolute;
+	bottom: 24px;
+	left: 24px;
+	padding: 6px 10px;
+	border: 1px solid var(--pill-line);
+	background: var(--bg);
+	line-height: 1;
+}
+
+/* Subscribe, GitHub and Contact sit together at the right of the footer. */
 .site-footer-links {
 	display: flex;
 	gap: 16px;
