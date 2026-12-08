@@ -9,7 +9,7 @@ keyPoint: Probably yes. At least under section 18 of the Australian Consumer Law
 tags: Consumer Law
 ---
 
-The answer seems obvious. As a customer, when you ask a company or professional that is providing you with a service for advice, and you later rely on that advice, and it turns out the advice was wrong and you incur loss or damage, then it's the fault of the company, right? The same applies for statements or representations, not just when you explicitly ask.
+The answer seems obvious. When you ask a company that is providing you with a service for advice, and you later rely on that advice, and it turns out the advice was wrong and you incur loss or damage, then it's the fault of the company, right? The same applies for statements or representations the company makes, not just when you explicitly ask.
 
 After all, the tort of negligent misstatement was explained early on[^1], and the Australian Consumer Law (<abbr title="Australian Consumer Law">ACL</abbr>)[^2] spells it out unambiguously in section 18(1), "Misleading or deceptive conduct":
 
@@ -27,11 +27,9 @@ Air Canada tried to convince British Columbia's Civil Resolution Tribunal that i
 
 The Tribunal was having none of this. Moffatt relied on the information, he acted on it, and shouldn't have had to know which policy applied when and for what, and which part of Air Canada's website was more trustworthy than the other.[^4]
 
-The Australian Competition and Consumer Commission's (<abbr title="Australian Competition and Consumer Commission">ACCC</abbr>) case[^5] against JustAnswer's misleading conduct and price representations[^6] shows that the ACL does cover garbage coming out of website chat windows.
+While it didn't deal with the question of AI chatbot output, the Australian Competition and Consumer Commission's (<abbr title="Australian Competition and Consumer Commission">ACCC</abbr>) case[^5] against JustAnswer shows that the ACL does cover garbage coming out of website chat windows.
 
-In that case, a chat "widget" lied to customers via a pre-scripted statement, saying customers could access its services for a one-off fee of $2, when really, use of the service required an ongoing monthly subscription fee **on top** of the two bucks.
-
-JustAnswer just had to pay $10 million (AUD) in penalties[^7].
+In that case, a chat "widget" lied to customers via a pre-scripted statement, saying customers could access its services for a one-off fee of $2, when really, use of the service required an ongoing monthly subscription fee **on top** of the two bucks. For misleading conduct and price representations, JustAnswer "just" had to pay $10 million (AUD) in penalties[^6][^7].
 
 ## Who's the "person"?
 
