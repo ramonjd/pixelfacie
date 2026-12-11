@@ -6,14 +6,22 @@ image: computer-did-it.svg
 imageAlt: The Pixel Facie robot posing for a mugshot with a placard reading 478.1 and a speech bubble saying "Not me!", while a computer showing a command prompt glows dimly beside it, drawn in amber LED dots on a dark panel
 keyQuestion: Can anyone be charged when an AI agent hacks a government system?
 keyPoint: Not under current law. The *Criminal Code*'s hacking offence (s 478.1) needs a person's voluntary conduct plus intent or knowledge.
-tags: Criminal law
+tags: Criminal Law
 ---
 
 When news broke in September that an OpenAI agent had hacked into a Medicare data service portal back in June, people were rightly outraged. [Politicians made noises](https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078), Sam Altman expressed "concern", and the media probably got a lot of clicks out of it.
 
-OpenAI didn't give anyone a heads-up until nearly 3 months after it happened, and then, when they decided to, emailed a generic mailbox. This wasn't some hacker using OpenAI models, but OpenAI itself. OpenAI said, in a [blog post](https://openai.com/index/how-we-will-do-better-for-australia/) attributed only to "OpenAI", that they were "sorry", so it's all okay. Job done.
+OpenAI didn't give anyone a heads-up until nearly 3 months after it happened, and then, when they decided to, emailed a generic mailbox.
 
-So what were the penalties for the breach and delay in response? You know the answer already. And you know where you yourself would end up if you were caught hacking into a secure government portal. You would be in jail because it is a crime. But an AI agent?
+This wasn't some hacker using OpenAI models, but OpenAI itself. 
+
+OpenAI said in a [blog post](https://openai.com/index/how-we-will-do-better-for-australia/) attributed only to "OpenAI" that they were "sorry", so it's all okay. Job done.
+
+So what were the penalties for the breach and delay in response? 
+
+You know the answer already. 
+
+And you know where you yourself would end up if you were caught hacking into a secure government portal. You would be in jail because it is a crime. But an AI agent?
 
 ## Can an AI commit a crime?
 
@@ -70,4 +78,4 @@ And a law is only as good as its reach. It might have caught OpenAI, an identifi
 [^4]: Because I briefly mentioned the definition of "agent" in my last note [LOL Soz! Our AI agent hallucinated. Your loss.](/notes/lol-soz-our-ai-agent-hallucinated-your-loss/) I will give a mention to Part 2.5 of the CCA, "Corporate criminal responsibility". Division 12, s 12.2, provides that offences committed by body corporate employees, agents or officers must be attributed to the body corporate. Whether it's enough to expand the definition of "agent" to include AI agents, despite the use of the word "agent", I don't know. I'm no expert, but I'd guess it's the wrong avenue. AI is, fundamentally, a tool, so it doesn't strictly have a legal personality. I mean, you can't sue an AI agent, or throw its butt in prison.
 [^5]: Department of the Prime Minister and Cabinet, *Rapid Review into Australian Government Arrangements for an AI‑Driven Cyber Incident* (Report, November 2026) 4, rec 8.
 [^6]: *Online Safety Act 2021* (Cth) ss 143–144.
-[^7]: Currently set by *Crimes (Amount of a Penalty Unit) Instrument 2026* (Cth) s 5, made under *Crimes Act 1914* (Cth) s 4AA(1A).
+[^7]: $364 at the time of writing. Currently set by *Crimes (Amount of a Penalty Unit) Instrument 2026* (Cth) s 5, made under *Crimes Act 1914* (Cth) s 4AA(1A).
