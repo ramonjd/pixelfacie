@@ -373,33 +373,33 @@ a.label:hover {
 	color: var(--accent);
 }
 
-/* The heading and the robot in a dark display panel, the robot under the
-   heading on a phone. */
+/* The heading and the robot in a dark display panel. Sizes scale with the
+   screen so the latest note still shows on the first screen of a phone. */
 .home-display {
 	display: flex;
 	align-items: flex-end;
 	justify-content: space-between;
-	gap: 24px 40px;
-	margin-top: 40px;
-	padding: 40px;
+	gap: clamp(16px, 4vw, 40px);
+	margin-top: clamp(24px, 4vw, 40px);
+	padding: clamp(20px, 3vw, 40px);
 	border: 1px solid var(--line);
 	border-radius: 8px;
 }
 
 .tagline {
 	max-width: 11em;
-	font-size: clamp(36px, 6vw, 64px);
+	font-size: clamp(26px, 4vw + 12px, 64px);
 }
 
 .home-robot {
 	flex: none;
+	width: clamp(54px, 10vw, 90px);
+	height: auto;
 }
 
 @media (max-width: 600px) {
-	.home-display {
-		flex-direction: column;
-		align-items: flex-start;
-		padding: 28px 24px;
+	.tagline {
+		max-width: none;
 	}
 }
 
