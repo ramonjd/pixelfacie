@@ -492,6 +492,7 @@ function renderEarlierNotes(posts) {
 				<a class="label" href="/notes/">All notes →</a>
 			</div>
 			${renderPostList(earlier)}
+			${posts.length > earlier.length + 1 ? `<a class="label home-more" href="/notes/">All ${posts.length} notes →</a>` : ''}
 		</section>`;
 }
 

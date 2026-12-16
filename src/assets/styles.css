@@ -490,6 +490,10 @@ a.label:hover {
 	margin-top: 72px;
 }
 
+.home-more {
+	align-self: flex-start;
+}
+
 @media (max-width: 760px) {
 	.home-columns {
 		grid-template-columns: 1fr;
