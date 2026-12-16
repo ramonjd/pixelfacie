@@ -1,5 +1,5 @@
 ---
-title: It's not my fault, sir. The computer did it.
+title:  The computer made me do it.
 date: 2026-12-11
 summary: The Australian government has announced possible criminal penalties for AI companies that fail to prevent their agents doing harm.
 image: computer-did-it.svg
@@ -9,7 +9,7 @@ keyPoint: Not under current law. The *Criminal Code*'s hacking offence (s 478.1)
 tags: Criminal Law
 ---
 
-When news broke in September that an OpenAI agent had hacked into a Medicare data service portal back in June, people were rightly outraged. [Politicians made noises](https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078), Sam Altman expressed "concern", and the media probably got a lot of clicks out of it.
+When news broke in September that an OpenAI agent had hacked into Services Australia's Medicare Statistics Reporting Service back in June, people were rightly outraged. [Politicians made noises](https://www.abc.net.au/news/2026-09-24/ai-agent-accessed-australian-government-site-pm-says/107189078), Sam Altman expressed "concern", and the media probably got a lot of clicks out of it.
 
 OpenAI didn't give anyone a heads-up until nearly 3 months after it happened, and then, when they decided to, emailed a generic mailbox.
 
@@ -17,7 +17,7 @@ This wasn't some hacker using OpenAI models, but OpenAI itself.
 
 OpenAI said in a [blog post](https://openai.com/index/how-we-will-do-better-for-australia/) attributed only to "OpenAI" that they were "sorry", so it's all okay. Job done.
 
-So what were the penalties for the breach and delay in response? 
+So what were the penalties for the infiltration and delay in response? 
 
 You know the answer already. 
 
