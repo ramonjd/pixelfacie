@@ -9,32 +9,29 @@ keyPoint: There's no draft yet, but the likely ingredients are already published
 tags: Policy, AI law
 ---
 
-
 You know that scene in *Terminator 2*, when our heroes pay a visit to Miles Dyson, one of the researchers in the Cyberdyne lab that developed Skynet?
 
 First Sarah Connor shoots him with an assault rifle, and almost wipes out his wife and kid.
 
-If that wasn't horrific enough, he soon after learns that he played an instrumental role in the annihilation of human civilisation. Then he asks a very good question: "How were we supposed to know?"
+If that wasn't horrific enough, he soon after learns that he played an instrumental role in the extermination of human civilisation. Then he asks a very good question: "How were we supposed to know?"
 
 ![YouTube comment from @Digmer 5 years ago: "this dude got shot, was asked to destroy his life work, and he just joins the team, and then dies like a hero. mvp."](/notes/images/dude-was-shot-died-like-a-hero.png)
 
 It's a question the law may soon put to AI companies.
 
-In the last note — [The computer made me do it.](/notes/the-computer-made-me-do-it/) — I referred to the ["Rapid Review into Australian Government arrangements for an AI‑driven cyber incident"](https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident)[^1], a response to an incident in which an OpenAI agent accessed Services Australia's Medicare Statistics Reporting Service.
-
-It's worth noting that current government policy is to introduce [AI Standards legislation](https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections) that mandates security and protection measures, enforced by a proposed new regulator for AI safety. There is yet to be a draft.
+Current government policy is to introduce [AI Standards legislation](https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections) that mandates security and protection measures, enforced by a proposed new regulator for AI safety.
 
 ## How were we supposed to know?
 
+In the last note — [The computer made me do it.](/notes/the-computer-made-me-do-it/) — I referred to the ["Rapid Review into Australian Government arrangements for an AI‑driven cyber incident"](https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident)[^1], a response to an incident in which an OpenAI agent accessed Services Australia's Medicare Statistics Reporting Service.
+
 Recommendation 8 of the Rapid Review report suggested reforming the criminal law to consider penalties for "egregious regulatory non-compliance" and/or an offence of failing to prevent harm[^2].
 
-That first option is the link to the coming AI Standards: once they're law, a serious enough failure to meet them could become a criminal matter, not just a regulatory one.
+This links to the incoming AI Standards: once they're law, a serious enough failure to meet them could become a criminal matter, not just a regulatory blip.
 
 The report says "[c]riminal penalties may be justified where significant departures from accepted safety obligations"[^3] create substantial and foreseeable risks of serious harm.
 
-Let's imagine this law already exists, and AI risk management is no longer "voluntary". An AI agent developed and deployed by Cyberdyne misbehaves autonomously, leading to serious harm. What reasonable steps should Cyberdyne have taken to prevent it?
-
-Measuring any failure to implement reasonable safeguards depends on the type of harm, the business, the industry and other circumstances, but let's gloss over the specifics.
+Measuring any failure to implement reasonable safeguards depends on the type of harm, the business, the industry and other circumstances.
 
 Any tech company should probably be aware of what others in the industry are doing, or at least engage experts to consult them on best practices. There are plenty of official resources out there. The Australian Signals Directorate, for example, publishes guidelines to help protect systems from cyber threats[^4]. The big frontier model players regularly publish frameworks and guidance[^5].
 
@@ -59,7 +56,9 @@ We can guess what the Australian AI Standards might contain in relation to the p
 - guidance on reasonable steps, risk mitigation and compliance obligations
 - auditing and assessment obligations
 
-What's clear is that the threat of AI-driven harm is real and not going away. Whatever the rules are, they should be clear and the penalties for breach meaningful. Making industry responsible for the systems they create and run shouldn't be a box-ticking exercise that CEOs do over lunch with their lawyers.
+Whatever the rules are, they should be clear and the penalties for breach meaningful. Making industry responsible for the systems they create and run shouldn't be a box-ticking exercise that CEOs do over lunch with their lawyers.
+
+If we'd gotten AI standards right, Miles mightn't have needed to ask "How were we supposed to know?" The answer would have been in his quarterly risk assessment audit, somewhere between "model self-improvement protocols" and "nuclear annihilation".
 
 ## Open questions
 
@@ -78,7 +77,7 @@ What's clear is that the threat of AI-driven harm is real and not going away. Wh
 - [Guidance on adequate procedures to prevent the commission of foreign bribery](https://www.ag.gov.au/crime/publications/guidance-adequate-procedures-prevent-commission-foreign-bribery) · Attorney-General's Department
 - [Zero risk isn't the job: a CISO's guide to agentic AI](https://claude.com/resources/articles/ciso-guide-to-agentic-ai) · Anthropic
 
-[^1]: Department of the Prime Minister and Cabinet, *Rapid Review into Australian Government Arrangements for an AI‑Driven Cyber Incident* (Report, November 2026) <https://www.pmc.gov.au/resources/rapid-review-australian-government-arrangements-ai-driven-cyber-incident/overview-incident>.
+[^1]: Department of the Prime Minister and Cabinet, *Rapid Review into Australian Government Arrangements for an AI‑Driven Cyber Incident* (Report, November 2026) <https://www.pmc.gov.au/sites/default/files/resource/download/rapid-review-ai-cyber-incident.pdf>.
 [^2]: *Rapid Review* (n 1) 4, rec 8.
 [^3]: Ibid 17.
 [^4]: Australian Signals Directorate, *Information Security Manual* (December 2026) <https://www.cyber.gov.au/ism/2026-12>.
