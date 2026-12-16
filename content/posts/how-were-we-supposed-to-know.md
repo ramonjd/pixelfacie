@@ -1,6 +1,6 @@
 ---
 title: How were we supposed to know?
-date: 2026-12-14
+date: 2026-12-16
 summary: A brief investigation into the reasonable steps a company might have to take to prevent AI harm.
 image: judgment-horizon.svg
 imageAlt: The Pixel Facie robot, seen from behind, watching a mushroom cloud rise over a city skyline, drawn in amber LED dots on a dark panel
@@ -33,7 +33,7 @@ The report says "[c]riminal penalties may be justified where significant departu
 
 Of course, measuring any failure to implement reasonable safeguards depends on the type of harm, the business, the industry and other circumstances.
 
-That notwithstanding, any tech company should probably be aware of what others in the industry are doing, or at least engage experts to consult them on best practices. Ask anyone in tech and you'll discover that it's generally accepted that AI agents need guardrails and safeguards against misuse. 
+That notwithstanding, any tech company should probably be aware of what others in the industry are doing, or at least engage experts to consult them on best practices. Ask anyone in tech and you'll discover that it's generally accepted that AI agents need guardrails and safeguards against misuse.
 
 There are plenty of official resources out there. The Australian Signals Directorate, for example, publishes guidelines to help protect systems from cyber threats[^4]. The big frontier model players also regularly publish frameworks and guidance[^5].
 
