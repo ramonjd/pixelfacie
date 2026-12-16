@@ -31,11 +31,13 @@ This links to the incoming AI Standards: once they're law, a serious enough fail
 
 The report says "[c]riminal penalties may be justified where significant departures from accepted safety obligations"[^3] create substantial and foreseeable risks of serious harm.
 
-Measuring any failure to implement reasonable safeguards depends on the type of harm, the business, the industry and other circumstances.
+Of course, measuring any failure to implement reasonable safeguards depends on the type of harm, the business, the industry and other circumstances.
 
-Any tech company should probably be aware of what others in the industry are doing, or at least engage experts to consult them on best practices. There are plenty of official resources out there. The Australian Signals Directorate, for example, publishes guidelines to help protect systems from cyber threats[^4]. The big frontier model players regularly publish frameworks and guidance[^5].
+That notwithstanding, any tech company should probably be aware of what others in the industry are doing, or at least engage experts to consult them on best practices. Ask anyone in tech and you'll discover that it's generally accepted that AI agents need guardrails and safeguards against misuse. 
 
-It's generally accepted that AI agents need guardrails and safeguards against misuse. The [International AI Safety Report 2026](https://arxiv.org/abs/2602.21012)[^6] describes the risks posed by AI if left unchecked, for example malicious use and AI-assisted cyberattacks, and documents risk mitigation strategies such as:
+There are plenty of official resources out there. The Australian Signals Directorate, for example, publishes guidelines to help protect systems from cyber threats[^4]. The big frontier model players also regularly publish frameworks and guidance[^5].
+
+The [International AI Safety Report 2026](https://arxiv.org/abs/2602.21012)[^6] describes the risks posed by AI if left unchecked, for example malicious use and AI-assisted cyberattacks, and documents risk mitigation strategies such as:
 
 - AI model evaluation testing (does it do what we want or hope it will do)
 - Controls on protected data and systems to prevent unauthorised access or use
@@ -45,7 +47,9 @@ The coming AI Standards may state, in similarly general terms, which safeguards 
 
 Something too generic might be difficult to enforce, while something too specific could become stale and irrelevant very quickly.
 
-California's [Transparency in Frontier Artificial Intelligence Act](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53), enacted as Senate Bill 53, seems to take the general route. It states that large frontier developers need to make public how they incorporate national and international standards and industry-consensus best practices, set and assess thresholds for catastrophic risk, apply mitigations, and use third-party assessment of those strategies[^8]. The Rapid Review takes a similar line in Recommendation 5, proposing that any new standards should draw on "existing, accepted regulatory and law-enforcement mechanisms by international counterparts"[^9].
+California's [Transparency in Frontier Artificial Intelligence Act](https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53), enacted as Senate Bill 53, seems to take the general route. It states that large frontier developers need to make public how they incorporate national and international standards and industry-consensus best practices, set and assess thresholds for catastrophic risk, apply mitigations, and use third-party assessment of those strategies[^8]. 
+
+The Rapid Review takes a similar line in Recommendation 5, proposing that any new standards should draw on "existing, accepted regulatory and law-enforcement mechanisms by international counterparts"[^9].
 
 Other areas of the law already define what is reasonable when it comes to preventing harm. Section 18 of the *Work Health and Safety Act 2011* (Cth) lays out what is "reasonably practicable" in ensuring health and safety, including the likelihood of the risk occurring, what the person knows or ought to know, and whether the cost of preventing the risk was grossly disproportionate to the risk[^10]. And the Attorney-General's Department publishes [guidance on adequate procedures to prevent foreign bribery](https://www.ag.gov.au/crime/publications/guidance-adequate-procedures-prevent-commission-foreign-bribery)[^11].
 
