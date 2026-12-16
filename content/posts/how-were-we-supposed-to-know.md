@@ -7,7 +7,6 @@ imageAlt: The Pixel Facie robot, seen from behind, watching a mushroom cloud ris
 keyQuestion: What could count as "reasonable steps" under Australia's coming AI Standards?
 keyPoint: There's no draft yet, but the likely ingredients are already published: national cyber guidance, the EU Code of Practice, California's frontier AI law, and Australia's existing "reasonably practicable" test.
 tags: Policy, AI law
-draft: true
 ---
 
 
